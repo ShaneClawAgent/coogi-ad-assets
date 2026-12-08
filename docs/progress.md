@@ -14,3 +14,4 @@ Where the project stands. One dated line per session, newest first.
 
 - 2026-12-05: Added the orchestrator setup. No assets changed.
 - 2026-12-08: Added aporro/meta-ads/ (TOFU, MOFU, BOFU, retention JPGs) for the APORRO Meta account; these paths are live in paused APORRO campaigns, so do not rename or move them.
+- 2026-12-08: Added aporro/meta-ads/evergreen/ (24 Native and Styling format ads: iMessage, NotesApp, Listicle, Wishlist x 6 products) for APORRO's evergreen creative testing campaign.
