@@ -18,3 +18,4 @@ Where the project stands. One dated line per session, newest first.
 - 2026-12-10: Added 9 APORRO 12 Days of Christmas Meta ads (4x5) in aporro/meta-ads/12-days/; uploaded to Meta account AP104 as paused ads.
 - 2026-12-10: Added aporro/meta-ads/redesign-dec10/ (52 redesigned APORRO Meta ads, 4x5, with Dec 10 store prices). Not loaded to Meta yet.
 - 2026-12-10: Added evergreen EV-211 (Magazine, The San Antonio Crewneck, 4x5 and 9x16) from the real model photo; live in COOGI Meta Broad Purchase.
+- 2026-12-10: Added creative-concepts/holiday-2026/ (18 holiday statics: 9 women's All Season, 8 fleece and tee, plus one 9x16) for the COOGI Meta Creative Concepts test campaign; paths are live in ads, so do not rename or move them.
