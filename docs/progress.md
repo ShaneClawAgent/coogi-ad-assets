@@ -21,3 +21,4 @@ Where the project stands. One dated line per session, newest first.
 - 2026-12-10: Added creative-concepts/holiday-2026/ (18 holiday statics: 9 women's All Season, 8 fleece and tee, plus one 9x16) for the COOGI Meta Creative Concepts test campaign; paths are live in ads, so do not rename or move them.
 - 2026-12-11: Added tapcart/12-days-christmas/ push image (900x600 and 300x200) for the COOGI 12 Days of Christmas sale.
 - 2026-12-11: Added site/shipping-notice/ (shipping delay hero, desktop and mobile) and site/12-days-christmas/ (12 Days hero with free mystery gift line, desktop 1920x800 and mobile 1080x1350). Not on the site yet.
+- 2026-12-11: Added site/12-days-christmas/mystery-box/ (two mystery gift box hero concepts, luxe and pop, desktop 1920x800 and mobile 1080x1350). Concepts only, not on the site.
