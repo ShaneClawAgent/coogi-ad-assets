@@ -26,3 +26,4 @@ Where the project stands. One dated line per session, newest first.
 - 2026-12-12: Added tapcart/12-days-christmas/push_last_day_mystery_gift_* (last day for mystery gift + up to 40% off sale section, 900x600 and 300x200).
 - 2026-12-13: Mystery gift offer ended. Added 12 Days hero without the gift (site/12-days-christmas/coogi-12-days-hero-*).
 - 2026-12-13: Tapcart push image for 12 Days sale without mystery gift (tapcart/12-days-christmas/push_12_days_sale_*).
+- 2026-12-13: Push image with blue multi + red trucker jackets (tapcart/12-days-christmas/push_12_days_sale_two_truckers_*).
