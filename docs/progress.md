@@ -28,3 +28,4 @@ Where the project stands. One dated line per session, newest first.
 - 2026-12-13: Tapcart push image for 12 Days sale without mystery gift (tapcart/12-days-christmas/push_12_days_sale_*).
 - 2026-12-13: Push image with blue multi + red trucker jackets (tapcart/12-days-christmas/push_12_days_sale_two_truckers_*).
 - 2026-12-13: Added four TikTok 12 Days videos (tiktok/12-days-christmas/COOGI_12Days_TT_00*_9x16.mp4: trucker, all-season, gift edit, sale section) for the TikTok website campaign.
+- 2026-12-13: Added ad-ready creator clips for TikTok (tiktok/creator-ugc/COOGI_UGC_TT_00*_9x16.mp4); 003 is flipped so the logo reads correctly. Shane confirmed these can run.
