@@ -24,3 +24,4 @@ Where the project stands. One dated line per session, newest first.
 - 2026-12-11: Added site/12-days-christmas/mystery-box/ (two mystery gift box hero concepts, luxe and pop, desktop 1920x800 and mobile 1080x1350). Concepts only, not on the site.
 - 2026-12-11: Added email/12-days-christmas/email_mystery_box_hero_1200x800.jpg (mystery box hero for the second mystery gift email).
 - 2026-12-12: Added tapcart/12-days-christmas/push_last_day_mystery_gift_* (last day for mystery gift + up to 40% off sale section, 900x600 and 300x200).
+- 2026-12-13: Mystery gift offer ended. Added 12 Days hero without the gift (site/12-days-christmas/coogi-12-days-hero-*).
