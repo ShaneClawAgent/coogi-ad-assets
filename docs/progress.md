@@ -32,3 +32,4 @@ Where the project stands. One dated line per session, newest first.
 - 2026-12-13: Added Tapcart push image, 12 Days gifts for him and her (Red Alert crewneck, women's all-season cardigan), 900x600 and 300x200.
 - 2026-12-13: Added Tapcart push image in a new editorial style, The Gift Edit (cream background, photo cards for him and her), 900x600 and 300x200.
 - 2026-12-13: Added email hero, The Gift Edit, 1200x800 (email/12-days-christmas/).
+- 2026-12-14: Added Tapcart push image in a bold dark style, up to 40% off sale section + still time for Christmas (classic crewneck lifestyle photo), 900x600 and 300x200.
