@@ -34,3 +34,4 @@ Where the project stands. One dated line per session, newest first.
 - 2026-12-13: Added email hero, The Gift Edit, 1200x800 (email/12-days-christmas/).
 - 2026-12-14: Added Tapcart push image in a bold dark style, up to 40% off sale section + still time for Christmas (classic crewneck lifestyle photo), 900x600 and 300x200.
 - 2026-12-14: Added email hero, up to 40% off + still time for Christmas, 1200x800.
+- 2026-12-15: Added Tapcart push image and email hero, 12 Days royal and red (Crown Reserve Script Hoodie crimson and royal, Red Alert Crewneck; three-panel layout, site product photos).
