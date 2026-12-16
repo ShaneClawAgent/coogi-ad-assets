@@ -38,3 +38,4 @@ Where the project stands. One dated line per session, newest first.
 - 2026-12-15: Added two Tapcart push images without Red Alert: royal script set (dark lifestyle) and script hoodies + joggers (three-panel), 900x600 and 300x200.
 - 2026-12-16: Added Tapcart push image, There's Still Time (light background, women's all-season cardigan + royal script hoodie), 900x600 and 300x200.
 - 2026-12-16: Added Fine Gauge Knit Collection hero banners (site/fine-gauge/): desktop 1920x800 and mobile 1080x1350, built from the four on-model product photos with no cutouts.
+- 2026-12-16: Fine Gauge hero live on coogi.com homepage as a new Custom liquid section directly below the 12 Days hero, linking to /collections/fine-gauge-knit (desktop + mobile images in Shopify Files).
