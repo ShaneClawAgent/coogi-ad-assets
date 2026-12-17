@@ -50,3 +50,4 @@ Where the project stands. One dated line per session, newest first.
 - 2026-12-16: Hextom bar (12 Days of Christmas) now leads with the ground cutoff (Order By Thu 12/17, 1 PM ET); Hextom app embed (QAB Core Snippet) turned on in the live theme because the bar had stopped loading. Added $15 UPS 3 Day Select flat rate to the US shipping zone.
 - 2026-12-16: Added Christmas delivery schedule Tapcart push image (tapcart/christmas-delivery/, 900x600 + 300x200).
 - 2026-12-17: Added 'Last Day For Ground Shipping' Tapcart push image (tapcart/christmas-delivery/).
+- 2026-12-17: Added last-day ground shipping email hero (email/christmas-delivery/).
