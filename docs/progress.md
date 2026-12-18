@@ -52,3 +52,4 @@ Where the project stands. One dated line per session, newest first.
 - 2026-12-17: Added 'Last Day For Ground Shipping' Tapcart push image (tapcart/christmas-delivery/).
 - 2026-12-17: Added last-day ground shipping email hero (email/christmas-delivery/).
 - 2026-12-17: Delivery schedule banners re-cut with ground shipping slashed out (deadline passed).
+- 2026-12-18: Tapcart push image for last call on 3 Day Select shipping.
