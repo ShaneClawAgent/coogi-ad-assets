@@ -54,3 +54,4 @@ Where the project stands. One dated line per session, newest first.
 - 2026-12-17: Delivery schedule banners re-cut with ground shipping slashed out (deadline passed).
 - 2026-12-18: Tapcart push image for last call on 3 Day Select shipping.
 - 2026-12-18: Delivery schedule banners re-cut: ground and 3-day slashed, 2-day highlighted.
+- 2026-12-19: Delivery schedule banners re-cut with double points and free expedited shipping strip.
