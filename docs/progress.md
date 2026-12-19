@@ -61,3 +61,4 @@ Where the project stands. One dated line per session, newest first.
 - 2026-12-19: Land Crewneck new-arrival email built as an Omnisend draft (not sent); HTML in email/land/email_land.html.
 - 2026-12-19: Land Crewneck email: added 2 Day Shipping / Monday 12/21 last-day lines.
 - 2026-12-19: Land Crewneck email: 2 Day Shipping Christmas message moved to a band above the hero.
+- 2026-12-19: Tapcart push image for the Land Crewneck with double rewards points.
