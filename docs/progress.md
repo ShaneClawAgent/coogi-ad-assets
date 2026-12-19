@@ -67,3 +67,4 @@ Where the project stands. One dated line per session, newest first.
 - 2026-12-19: Land Crewneck GIFs: MMS version under 500 KB and a larger email version.
 - 2026-12-19: Land Skully on-model photo (supplied by Shane) prepared 2048x2048 for Shopify.
 - 2026-12-19: Fine Gauge Knit Meta ad creatives (8, supplied by Shane) stored for the test campaign; Land, Fort Worth, San Antonio and Dallas ad creatives built and stored in Shopify Files.
+- 2026-12-19: Meta test campaigns created PAUSED: Fine Gauge Knit (campaign 120251133262480097, ad set 120251133263510097, 8 ads, $150/day, lands on /collections/fine-gauge-knit) and New Arrivals Gift (campaign 120251133294770097, ad set 120251133294890097, 4 ads: Fort Worth, San Antonio, Dallas, Land; $100/day; product pages). Also paused: EV-211 Land TwoUp in Evergreen (120251133101030097), F-09 Fort Worth Gift Box in Creative Concepts (120251133162580097).
