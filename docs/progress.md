@@ -56,3 +56,4 @@ Where the project stands. One dated line per session, newest first.
 - 2026-12-18: Delivery schedule banners re-cut: ground and 3-day slashed, 2-day highlighted.
 - 2026-12-19: Delivery schedule banners re-cut with double points and free expedited shipping strip.
 - 2026-12-19: Delivery schedule banners re-cut with large free 2-3 day shipping over $400 band.
+- 2026-12-19: Delivery schedule banners reworded to Free 2 Day Shipping on orders over $400.
