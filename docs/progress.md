@@ -63,3 +63,4 @@ Where the project stands. One dated line per session, newest first.
 - 2026-12-19: Land Crewneck email: 2 Day Shipping Christmas message moved to a band above the hero.
 - 2026-12-19: Tapcart push image for the Land Crewneck with double rewards points.
 - 2026-12-19: Land push image v2 adds Get It By Christmas / free 2 day shipping over $400 / order by Mon 1 PM ET.
+- 2026-12-19: Land push image re-rendered at 1800x1200 for sharpness.
