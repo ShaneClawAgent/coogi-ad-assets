@@ -72,3 +72,4 @@ Where the project stands. One dated line per session, newest first.
 - 2026-12-19 (afternoon): Meta changes with Shane's go-ahead: Fine Gauge Knit and In-Stock Statics campaigns switched ACTIVE (Land ad T-11 added to Test B, 120251133459220097); New Arrivals Gift campaign 120251133294770097 ARCHIVED; Evergreen: UGC ad set 120250859821650097 paused, ads EV-010, EV-156, EV-029 paused, budget $600 -> $425 ($350 refused by Meta: ad set minimum spends). To do: pause T-05 Dallas ad (120251133448590097) the night of Dec 24.
 - 2026-12-19: Land push image v3 with 20% off sitewide badge (ends Dec 24).
 - 2026-12-19: Land + Fort Worth email with split hero (Omnisend draft 6b27116dfbcebe3e17f69c23).
+- 2026-12-20: 12 Days email with in-stock truckers, sweaters, tees.
