@@ -75,3 +75,4 @@ Where the project stands. One dated line per session, newest first.
 - 2026-12-20: 12 Days email with in-stock truckers, sweaters, tees.
 - 2026-12-20: Last chance Christmas delivery email + hero.
 - 2026-12-21: Last hour free 2 day shipping email hero (Fort Worth night photo).
+- 2026-12-21: Delivery schedule banners re-cut: 2-day slashed, overnight highlighted, Free Overnight Shipping on orders $500 and over.
