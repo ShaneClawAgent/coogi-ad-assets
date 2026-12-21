@@ -74,3 +74,4 @@ Where the project stands. One dated line per session, newest first.
 - 2026-12-19: Land + Fort Worth email with split hero (Omnisend draft 6b27116dfbcebe3e17f69c23).
 - 2026-12-20: 12 Days email with in-stock truckers, sweaters, tees.
 - 2026-12-20: Last chance Christmas delivery email + hero.
+- 2026-12-21: Last hour free 2 day shipping email hero (Fort Worth night photo).
