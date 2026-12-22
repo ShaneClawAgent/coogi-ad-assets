@@ -77,3 +77,4 @@ Where the project stands. One dated line per session, newest first.
 - 2026-12-21: Last hour free 2 day shipping email hero (Fort Worth night photo).
 - 2026-12-21: Delivery schedule banners re-cut: 2-day slashed, overnight highlighted, Free Overnight Shipping on orders $500 and over.
 - 2026-12-21: Free overnight shipping ($500+) email, hero, push image; checkout rates updated (2-3 Day $20 all orders, Next Day Air free at $500+, 3 Day Select removed).
+- 2026-12-22: 12 Days email + push in red block style with free overnight shipping $500+.
