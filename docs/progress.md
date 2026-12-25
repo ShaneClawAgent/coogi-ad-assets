@@ -84,3 +84,4 @@ Where the project stands. One dated line per session, newest first.
 - 2026-12-24 (later): Meta: paused both Holiday Statics ad sets (120250986626040097, 120250986625140097), gift ads T-09/T-10 and Land T-11. After audit, with Shane's go-ahead: Catalog retargeting ad set 120250838253660097 budget $275 -> $475; all 7 Boston Crewneck ads paused (sold out); 58 starved Evergreen ads (<$5 in 14 days) paused, 59 left live. Not done: turning off Advantage+ creative enhancements on top Broad ads (no connector tool; needs Ads Manager). Check-ins scheduled: Dec 27 New Year ads, Dec 28 Fine Gauge (cut $150 -> $75 if under 4x).
 - 2026-12-25: Merry Christmas email (hero + thank-you note + six red/green products at full price) built for Omnisend, email/merry-christmas/.
 - 2026-12-25: Merry Christmas Tapcart push image (tapcart/merry-christmas/).
+- 2026-12-25: Merry Christmas push image replaced with the email hero (tree scene) cut to 1200x800.
