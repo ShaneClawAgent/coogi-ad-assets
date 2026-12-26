@@ -85,3 +85,4 @@ Where the project stands. One dated line per session, newest first.
 - 2026-12-25: Merry Christmas email (hero + thank-you note + six red/green products at full price) built for Omnisend, email/merry-christmas/.
 - 2026-12-25: Merry Christmas Tapcart push image (tapcart/merry-christmas/).
 - 2026-12-25: Merry Christmas push image replaced with the email hero (tree scene) cut to 1200x800.
+- 2026-12-26: New Year's Fine Gauge Tapcart push image (tapcart/new-year-2027/).
