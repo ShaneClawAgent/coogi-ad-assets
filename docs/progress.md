@@ -88,3 +88,4 @@ Where the project stands. One dated line per session, newest first.
 - 2026-12-26: New Year's Fine Gauge Tapcart push image (tapcart/new-year-2027/).
 - 2026-12-26: New Year's Fine Gauge push redone as a Higgsfield rooftop scene (from the real quarter zip photos) with editorial type.
 - 2026-12-26: Tapcart home: 12 Days announcement bar deleted, 12 Days and Christmas delivery hero slides hidden, layout published as 'New Year 12.26'. New Year's Fine Gauge hero (1080x1350) made but not yet uploaded to Tapcart (image upload not possible in the embedded editor).
+- 2026-12-26: New Year's Fine Gauge email (email/new-year-fine-gauge/).
