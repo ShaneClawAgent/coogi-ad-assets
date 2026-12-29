@@ -90,3 +90,4 @@ Where the project stands. One dated line per session, newest first.
 - 2026-12-26: Tapcart home: 12 Days announcement bar deleted, 12 Days and Christmas delivery hero slides hidden, layout published as 'New Year 12.26'. New Year's Fine Gauge hero (1080x1350) made but not yet uploaded to Tapcart (image upload not possible in the embedded editor).
 - 2026-12-26: New Year's Fine Gauge email (email/new-year-fine-gauge/).
 - 2026-12-28: Malindi Bucket Bag back in stock email, OG and Fuchsia (email/malindi-back-in-stock/).
+- 2026-12-29: NY-07 Fine Gauge rooftop ad images (meta/new-year-2027/ny07_*).
