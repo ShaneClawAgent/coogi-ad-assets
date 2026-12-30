@@ -91,3 +91,4 @@ Where the project stands. One dated line per session, newest first.
 - 2026-12-26: New Year's Fine Gauge email (email/new-year-fine-gauge/).
 - 2026-12-28: Malindi Bucket Bag back in stock email, OG and Fuchsia (email/malindi-back-in-stock/).
 - 2026-12-29: NY-07 Fine Gauge rooftop ad images (meta/new-year-2027/ny07_*).
+- 2026-12-30: All-Season Mini Dress Orange Multi product photos, flats and on-model (site/product-photos/all-season-mini-dress-orange-multi/), for the new coogi.com draft listing.
