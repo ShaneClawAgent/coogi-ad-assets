@@ -93,3 +93,4 @@ Where the project stands. One dated line per session, newest first.
 - 2026-12-29: NY-07 Fine Gauge rooftop ad images (meta/new-year-2027/ny07_*).
 - 2026-12-31: Adelaide Crewneck launch: site hero (desktop + mobile) and Tapcart push image built from real product photos (site/adelaide, tapcart/adelaide); not yet live
 - 2026-12-31: Adelaide desktop hero v2: front on model + back view + cuff and neckline details, added graphics; not yet live
+- 2026-12-31: Adelaide mobile hero and Tapcart push v2 in the front/back style; not yet live
