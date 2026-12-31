@@ -94,3 +94,4 @@ Where the project stands. One dated line per session, newest first.
 - 2026-12-31: Adelaide Crewneck launch: site hero (desktop + mobile) and Tapcart push image built from real product photos (site/adelaide, tapcart/adelaide); not yet live
 - 2026-12-31: Adelaide desktop hero v2: front on model + back view + cuff and neckline details, added graphics; not yet live
 - 2026-12-31: Adelaide mobile hero and Tapcart push v2 in the front/back style; not yet live
+- 2026-12-31: Adelaide heroes re-cut to 1920x1000 and 1080x1800 to match the Double Points hero for rotation on the homepage
