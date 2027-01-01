@@ -98,3 +98,4 @@ Where the project stands. One dated line per session, newest first.
 - 2026-12-31: Adelaide launch email built (email/adelaide-launch); Omnisend draft, not sent
 - 2027-01-01: Kids Classic Zip Hoody product photos added (site/product-photos/kids-classic-zip-hoody) for the coogi.com product page
 - 2027-01-01: Kids Classic Zip Hoody back shot added (site/product-photos/kids-classic-zip-hoody); live on the product page
+- 2027-01-01: Kids OG Zip Hoody product photos added (site/product-photos/kids-og-zip-hoody) for the coogi.com product page
